@@ -130,6 +130,8 @@ This project is built with the following open-source software:
 
 MIT — see [LICENSE](LICENSE). The Ancroo name and the anchor logo are not covered by this license and remain the property of the author.
 
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
+
 ## Author
 
 **Stefan Schmidbauer** — [GitHub](https://github.com/Stefan-Schmidbauer) · [stefan@ancroo.com](mailto:stefan@ancroo.com)
