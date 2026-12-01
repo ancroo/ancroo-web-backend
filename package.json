@@ -29,7 +29,7 @@
     "@tailwindcss/vite": "^4.3.3",
     "@types/chrome": "^0.3.7",
     "eslint": "^10.14.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "prettier": "^3.9.10",
     "puppeteer-core": "^25.16.0",
     "tailwindcss": "^4.3.3",
